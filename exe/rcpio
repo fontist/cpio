@@ -2,3 +2,5 @@
 # frozen_string_literal: true
 
 require "cpio"
+
+exit Cpio::CLI.run(ARGV)
